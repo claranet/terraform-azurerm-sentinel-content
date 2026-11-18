@@ -1,3 +1,13 @@
+## 9.0.6 (2026-11-18)
+
+### Code Refactoring
+
+* bump `SentinelOne` package template version to 3.2.3 e8d7021
+
+### Miscellaneous Chores
+
+* **deps:** update dependency tflint to v0.66.0 616432b
+
 ## 9.0.5 (2026-11-13)
 
 ### Bug Fixes
