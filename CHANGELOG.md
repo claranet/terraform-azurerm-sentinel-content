@@ -1,3 +1,14 @@
+## 9.0.7 (2026-12-03)
+
+### Code Refactoring
+
+* bump `Microsoft Entra Id` package template version to 3.3.21 d37298e
+
+### Miscellaneous Chores
+
+* **deps:** update dependency opentofu to v1.13.10 3493923
+* **deps:** update dependency terraform-docs to v0.25.1 853425b
+
 ## 9.0.6 (2026-11-18)
 
 ### Code Refactoring
