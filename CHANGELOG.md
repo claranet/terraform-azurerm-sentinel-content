@@ -1,3 +1,15 @@
+## 9.0.8 (2026-12-09)
+
+### Code Refactoring
+
+* bump `Microsoft Entra Id` package template version to 3.3.23 bf77152
+* bump `Okta` package template version to 3.2.3 b5af82a
+* bump `Threat Intelligence` package template version to 3.2.3 8a30ac4
+
+### Miscellaneous Chores
+
+* **deps:** update dependency opentofu to v1.13.11 9950069
+
 ## 9.0.7 (2026-12-03)
 
 ### Code Refactoring
