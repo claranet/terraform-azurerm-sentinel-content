@@ -159,12 +159,12 @@
                                         "entityType": "Account",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Name",
-                                                "columnName": "AccountName"
+                                                "columnName": "AccountName",
+                                                "identifier": "Name"
                                             },
                                             {
-                                                "identifier": "UPNSuffix",
-                                                "columnName": "AccountUPNSuffix"
+                                                "columnName": "AccountUPNSuffix",
+                                                "identifier": "UPNSuffix"
                                             }
                                         ]
                                     },
@@ -172,20 +172,20 @@
                                         "entityType": "IP",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Address",
-                                                "columnName": "client_ipAddress_s"
+                                                "columnName": "client_ipAddress_s",
+                                                "identifier": "Address"
                                             }
                                         ]
                                     }
                                 ],
                                 "customDetails": {
+                                    "City": "City",
                                     "Country": "Country",
-                                    "FailedLoginCount": "FailedLoginCount",
-                                    "City": "City"
+                                    "FailedLoginCount": "FailedLoginCount"
                                 },
                                 "alertDetailsOverride": {
-                                    "alertDescriptionFormat": "Account {{actor_alternateId_s}} generated {{FailedLoginCount}} failed logins from IP {{client_ipAddress_s}} in the last 5 minutes.",
-                                    "alertDisplayNameFormat": "Failed logins from unknown or invalid user: {{actor_alternateId_s}} from IP {{client_ipAddress_s}}"
+                                    "alertDisplayNameFormat": "Failed logins from unknown or invalid user: {{actor_alternateId_s}} from IP {{client_ipAddress_s}}",
+                                    "alertDescriptionFormat": "Account {{actor_alternateId_s}} generated {{FailedLoginCount}} failed logins from IP {{client_ipAddress_s}} in the last 5 minutes."
                                 }
                             }
                         },
@@ -219,7 +219,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -317,12 +317,12 @@
                                         "entityType": "Account",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Name",
-                                                "columnName": "AccountName"
+                                                "columnName": "AccountName",
+                                                "identifier": "Name"
                                             },
                                             {
-                                                "identifier": "UPNSuffix",
-                                                "columnName": "AccountUPNSuffix"
+                                                "columnName": "AccountUPNSuffix",
+                                                "identifier": "UPNSuffix"
                                             }
                                         ]
                                     }
@@ -333,8 +333,8 @@
                                     "StartTime": "StartTime"
                                 },
                                 "alertDetailsOverride": {
-                                    "alertDescriptionFormat": "User {{actor_alternateId_s}} authenticated successfully from {{NumOfCountries}} countries within 3 hours.",
-                                    "alertDisplayNameFormat": "User {{actor_alternateId_s}} logged in from {{NumOfCountries}} countries within 3 hours"
+                                    "alertDisplayNameFormat": "User {{actor_alternateId_s}} logged in from {{NumOfCountries}} countries within 3 hours.",
+                                    "alertDescriptionFormat": "User {{actor_alternateId_s}} authenticated successfully from {{NumOfCountries}} countries within 3 hours"
                                 }
                             }
                         },
@@ -368,7 +368,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -466,20 +466,20 @@
                                         "entityType": "IP",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Address",
-                                                "columnName": "client_ipAddress_s"
+                                                "columnName": "client_ipAddress_s",
+                                                "identifier": "Address"
                                             }
                                         ]
                                     }
                                 ],
                                 "customDetails": {
+                                    "City": "City",
                                     "Country": "Country",
-                                    "Users": "Users",
-                                    "City": "City"
+                                    "Users": "Users"
                                 },
                                 "alertDetailsOverride": {
-                                    "alertDescriptionFormat": "{{DistinctUsers}} distinct users failed authentication from {{client_ipAddress_s}} in a 5 minute window.",
-                                    "alertDisplayNameFormat": "Potential password spray attack from IP {{client_ipAddress_s}}"
+                                    "alertDisplayNameFormat": "Potential password spray attack from IP {{client_ipAddress_s}}",
+                                    "alertDescriptionFormat": "{{DistinctUsers}} distinct users failed authentication from {{client_ipAddress_s}} in a 5 minute window."
                                 }
                             }
                         },
@@ -513,7 +513,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -611,12 +611,12 @@
                                         "entityType": "Account",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Name",
-                                                "columnName": "AccountName"
+                                                "columnName": "AccountName",
+                                                "identifier": "Name"
                                             },
                                             {
-                                                "identifier": "UPNSuffix",
-                                                "columnName": "AccountUPNSuffix"
+                                                "columnName": "AccountUPNSuffix",
+                                                "identifier": "UPNSuffix"
                                             }
                                         ]
                                     },
@@ -624,21 +624,21 @@
                                         "entityType": "IP",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Address",
-                                                "columnName": "client_ipAddress_s"
+                                                "columnName": "client_ipAddress_s",
+                                                "identifier": "Address"
                                             }
                                         ]
                                     }
                                 ],
                                 "customDetails": {
-                                    "Location": "Location",
                                     "UserAgentBrowser": "client_userAgent_browser_s",
+                                    "Location": "Location",
                                     "UserAgent": "client_userAgent_rawUserAgent_s",
                                     "UserAgentOS": "client_userAgent_os_s"
                                 },
                                 "alertDetailsOverride": {
-                                    "alertDescriptionFormat": "Okta FastPass declined a phishing attempt for {{actor_alternateId_s}} from {{client_ipAddress_s}} using {{client_userAgent_browser_s}}.",
-                                    "alertDisplayNameFormat": "Okta FastPass phishing attempt declined for {{actor_alternateId_s}}"
+                                    "alertDisplayNameFormat": "Okta FastPass phishing attempt declined for {{actor_alternateId_s}}",
+                                    "alertDescriptionFormat": "Okta FastPass declined a phishing attempt for {{actor_alternateId_s}} from {{client_ipAddress_s}} using {{client_userAgent_browser_s}}."
                                 }
                             }
                         },
@@ -672,7 +672,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -771,12 +771,12 @@
                                         "entityType": "Account",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Name",
-                                                "columnName": "AccountName"
+                                                "columnName": "AccountName",
+                                                "identifier": "Name"
                                             },
                                             {
-                                                "identifier": "UPNSuffix",
-                                                "columnName": "AccountUPNSuffix"
+                                                "columnName": "AccountUPNSuffix",
+                                                "identifier": "UPNSuffix"
                                             }
                                         ]
                                     },
@@ -784,24 +784,24 @@
                                         "entityType": "IP",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Address",
-                                                "columnName": "client_ipAddress_s"
+                                                "columnName": "client_ipAddress_s",
+                                                "identifier": "Address"
                                             }
                                         ]
                                     }
                                 ],
                                 "customDetails": {
-                                    "SessionId": "authenticationContext_externalSessionId_s",
+                                    "Location": "Location",
                                     "ActorOS": "client_userAgent_os_s",
-                                    "ActorDevice": "client_device_s",
-                                    "UserAgent": "client_userAgent_rawUserAgent_s",
+                                    "SessionId": "[if(true(), 'authenticationContext_externalSessionId_s', 'authenticationContext_externalSessionId_s')]",
                                     "ActorDisplayName": "actor_displayName_s",
+                                    "ActorDevice": "client_device_s",
                                     "ActorBrowser": "client_userAgent_browser_s",
-                                    "Location": "Location"
+                                    "UserAgent": "client_userAgent_rawUserAgent_s"
                                 },
                                 "alertDetailsOverride": {
-                                    "alertDescriptionFormat": "This query identifies users seen login from new geo location/country {{Location}} as well as a new device and performing critical operations.\n",
-                                    "alertDisplayNameFormat": "New Device/Location {{Location}} sign-in along with critical operation"
+                                    "alertDisplayNameFormat": "New Device/Location {{Location}} sign-in along with critical operation",
+                                    "alertDescriptionFormat": "This query identifies users seen login from new geo location/country {{Location}} as well as a new device and performing critical operations.\n"
                                 }
                             }
                         },
@@ -835,7 +835,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -930,27 +930,27 @@
                                         "entityType": "Account",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Name",
-                                                "columnName": "AccountName"
+                                                "columnName": "AccountName",
+                                                "identifier": "Name"
                                             },
                                             {
-                                                "identifier": "UPNSuffix",
-                                                "columnName": "AccountUPNSuffix"
+                                                "columnName": "AccountUPNSuffix",
+                                                "identifier": "UPNSuffix"
                                             }
                                         ]
                                     }
                                 ],
                                 "customDetails": {
-                                    "SessionId": "authenticationContext_externalSessionId_s",
-                                    "TotalAttempts": "totalattempts",
-                                    "Denies": "failures",
                                     "Duration": "seconds",
+                                    "SessionId": "[if(true(), 'authenticationContext_externalSessionId_s', 'authenticationContext_externalSessionId_s')]",
+                                    "Denies": "failures",
+                                    "TotalAttempts": "totalattempts",
                                     "Pushes": "pushes",
                                     "Successes": "successes"
                                 },
                                 "alertDetailsOverride": {
-                                    "alertDescriptionFormat": "Okta session {{authenticationContext_externalSessionId_s}} recorded {{pushes}} MFA pushes, over {{seconds}} seconds.",
-                                    "alertDisplayNameFormat": "MFA fatigue suspected for user {{actor_displayName_s}} ({{actor_alternateId_s}})"
+                                    "alertDisplayNameFormat": "MFA fatigue suspected for user {{actor_displayName_s}} ({{actor_alternateId_s}})",
+                                    "alertDescriptionFormat": "Okta session {{authenticationContext_externalSessionId_s}} recorded {{pushes}} MFA pushes, over {{seconds}} seconds."
                                 }
                             }
                         },
@@ -984,7 +984,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -1084,12 +1084,12 @@
                                         "entityType": "Account",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Name",
-                                                "columnName": "AccountName"
+                                                "columnName": "AccountName",
+                                                "identifier": "Name"
                                             },
                                             {
-                                                "identifier": "UPNSuffix",
-                                                "columnName": "AccountUPNSuffix"
+                                                "columnName": "AccountUPNSuffix",
+                                                "identifier": "UPNSuffix"
                                             }
                                         ]
                                     },
@@ -1097,22 +1097,22 @@
                                         "entityType": "IP",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Address",
-                                                "columnName": "client_ipAddress_s"
+                                                "columnName": "client_ipAddress_s",
+                                                "identifier": "Address"
                                             }
                                         ]
                                     }
                                 ],
                                 "customDetails": {
-                                    "AdminDeviceOS": "client_userAgent_os_s",
                                     "AdminDevice": "client_device_s",
-                                    "SessionId": "authenticationContext_externalSessionId_s",
+                                    "SessionId": "[if(true(), 'authenticationContext_externalSessionId_s', 'authenticationContext_externalSessionId_s')]",
                                     "UserAgent": "client_userAgent_rawUserAgent_s",
+                                    "AdminDeviceOS": "client_userAgent_os_s",
                                     "AdminDisplayName": "actor_displayName_s"
                                 },
                                 "alertDetailsOverride": {
-                                    "alertDescriptionFormat": "High-risk Okta activity by {{actor_displayName_s}} from IP {{client_ipAddress_s}} correlated with admin action during session {{authenticationContext_externalSessionId_s}}",
-                                    "alertDisplayNameFormat": "High-Risk admin activity by {{actor_displayName_s}} from IP {{client_ipAddress_s}}"
+                                    "alertDisplayNameFormat": "High-Risk admin activity by {{actor_displayName_s}} from IP {{client_ipAddress_s}}",
+                                    "alertDescriptionFormat": "High-risk Okta activity by {{actor_displayName_s}} from IP {{client_ipAddress_s}} correlated with admin action during session {{authenticationContext_externalSessionId_s}}"
                                 }
                             }
                         },
@@ -1146,7 +1146,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -1244,12 +1244,12 @@
                                         "entityType": "Account",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Name",
-                                                "columnName": "AccountName"
+                                                "columnName": "AccountName",
+                                                "identifier": "Name"
                                             },
                                             {
-                                                "identifier": "UPNSuffix",
-                                                "columnName": "AccountUPNSuffix"
+                                                "columnName": "AccountUPNSuffix",
+                                                "identifier": "UPNSuffix"
                                             }
                                         ]
                                     },
@@ -1257,22 +1257,22 @@
                                         "entityType": "IP",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Address",
-                                                "columnName": "client_ipAddress_s"
+                                                "columnName": "client_ipAddress_s",
+                                                "identifier": "Address"
                                             }
                                         ]
                                     }
                                 ],
                                 "customDetails": {
-                                    "ActorDisplayName": "actor_displayName_s",
                                     "UserAgent": "client_userAgent_rawUserAgent_s",
                                     "ActorDeviceOS": "NewDevice_osPlatform",
-                                    "ActorDeviceOSVersion": "NewDevice_osVersion",
-                                    "Location": "Location"
+                                    "ActorDisplayName": "actor_displayName_s",
+                                    "Location": "Location",
+                                    "ActorDeviceOSVersion": "NewDevice_osVersion"
                                 },
                                 "alertDetailsOverride": {
-                                    "alertDescriptionFormat": "User {{actor_displayName_s}} ({{actor_alternateId_s}}) registered a device from {{client_ipAddress_s}} and the IP is associated with malicious activity in Okta ThreatInsight.",
-                                    "alertDisplayNameFormat": "Device registration from Malicious IP {{client_ipAddress_s}}"
+                                    "alertDisplayNameFormat": "Device registration from Malicious IP {{client_ipAddress_s}}",
+                                    "alertDescriptionFormat": "User {{actor_displayName_s}} ({{actor_alternateId_s}}) registered a device from {{client_ipAddress_s}} and the IP is associated with malicious activity in Okta ThreatInsight."
                                 }
                             }
                         },
@@ -1306,7 +1306,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -1405,26 +1405,26 @@
                                         "entityType": "Account",
                                         "fieldMappings": [
                                             {
-                                                "identifier": "Name",
-                                                "columnName": "AccountName"
+                                                "columnName": "AccountName",
+                                                "identifier": "Name"
                                             },
                                             {
-                                                "identifier": "UPNSuffix",
-                                                "columnName": "AccountUPNSuffix"
+                                                "columnName": "AccountUPNSuffix",
+                                                "identifier": "UPNSuffix"
                                             }
                                         ]
                                     }
                                 ],
                                 "customDetails": {
-                                    "ActorDisplayName": "actor_displayName_s",
-                                    "TargetUserAltId": "TargetUser_alternateId",
-                                    "EventType": "eventType_s",
                                     "TargetUserName": "TargetUser_displayName",
-                                    "TargetUserType": "TargetUser_type"
+                                    "TargetUserType": "TargetUser_type",
+                                    "ActorDisplayName": "actor_displayName_s",
+                                    "TargetUserAltId": "[if(true(), 'TargetUser_alternateId', 'TargetUser_alternateId')]",
+                                    "EventType": "eventType_s"
                                 },
                                 "alertDetailsOverride": {
-                                    "alertDescriptionFormat": "Okta user session impersonation succeeded. Actor {{actor_alternateId_s}} impersonated target {{TargetUser_alternateId}} during {{eventType_s}}.",
-                                    "alertDisplayNameFormat": "Okta session impersonation by {{actor_displayName_s}} for {{TargetUser_displayName}}"
+                                    "alertDisplayNameFormat": "Okta session impersonation by {{actor_displayName_s}} for {{TargetUser_displayName}}",
+                                    "alertDescriptionFormat": "Okta user session impersonation succeeded. Actor {{actor_alternateId_s}} impersonated target {{TargetUser_alternateId}} during {{eventType_s}}."
                                 }
                             }
                         },
@@ -1458,7 +1458,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -1490,13 +1490,12 @@
                         }
                     ]
                 }
-            },
-            "condition": "[parameters('DeployAnalyticsRule')]"
+            }
         },
         {
             "type": "Microsoft.OperationalInsights/workspaces/providers/contentTemplates",
             "apiVersion": "2023-04-01-preview",
-            "name": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/', concat(parameters('workspace'),'-dc-',uniquestring('OktaSSOv2')), '3.2.2')]",
+            "name": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/', concat(parameters('workspace'),'-dc-',uniquestring('OktaSSOv2')), '3.2.3')]",
             "location": "[parameters('workspace-location')]",
             "dependsOn": [
                 "[extensionResourceId(resourceId('Microsoft.OperationalInsights/workspaces', parameters('workspace')), 'Microsoft.SecurityInsights/contentPackages', 'azuresentinel.azure-sentinel-solution-okta')]"
@@ -1507,7 +1506,7 @@
                 "contentKind": "DataConnector",
                 "mainTemplate": {
                     "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
-                    "contentVersion": "3.2.2",
+                    "contentVersion": "3.2.3",
                     "parameters": {},
                     "variables": {},
                     "resources": [
@@ -1579,7 +1578,7 @@
                                     },
                                     "instructionSteps": [
                                         {
-                                            "description": "To enable the Okta Single Sign-On for Microsoft Sentinel, provide the required information below and click on Connect.\n>",
+                                            "description": "To enable the Okta Single Sign-On for Microsoft Sentinel, provide the required information below and click on Connect.\n> Rate-limit handling checks every response with an 85% remaining-quota threshold, using the X-Rate-Limit-Limit, X-Rate-Limit-Remaining, and X-Rate-Limit-Reset response headers. The reset value is interpreted as Unix seconds for retry timing; Retry-After is not required when the reset header is present.",
                                             "instructions": [
                                                 {
                                                     "type": "DataConnectorsGrid",
@@ -1644,7 +1643,7 @@
                                 "parentId": "[extensionResourceId(resourceId('Microsoft.OperationalInsights/workspaces', parameters('workspace')), 'Microsoft.SecurityInsights/dataConnectorDefinitions', 'OktaSSOv2')]",
                                 "contentId": "OktaSSOv2",
                                 "kind": "DataConnector",
-                                "version": "3.2.2",
+                                "version": "3.2.3",
                                 "source": {
                                     "sourceId": "azuresentinel.azure-sentinel-solution-okta",
                                     "name": "Okta Single Sign-On",
@@ -1663,7 +1662,7 @@
                                 "dependencies": {
                                     "criteria": [
                                         {
-                                            "version": "3.2.2",
+                                            "version": "3.2.3",
                                             "contentId": "OktaSSOv2Connections",
                                             "kind": "ResourcesDataConnector"
                                         }
@@ -1785,349 +1784,408 @@
                             "properties": {
                                 "schema": {
                                     "name": "OktaV2_CL",
+                                    "description": "Okta System Log events covering authentication, user activity, and administrative operations, normalized by the Okta V2 connector.",
                                     "columns": [
                                         {
                                             "name": "ActingAppName",
+                                            "description": "Browser name reported in the client user agent.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "ActingAppType",
+                                            "description": "Application category assigned by the connector; set to Browser.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "ActorDetailEntry",
+                                            "description": "Additional details about the actor that performed the action.",
                                             "type": "dynamic",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "ActorDisplayName",
+                                            "description": "Display name of the actor that performed the action.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "ActorSessionId",
+                                            "description": "External session identifier from the authentication context, used to correlate events in the same user session.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "ActorUserId",
+                                            "description": "Okta actor identifier, with the unknown identifier converted to an empty value.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "ActorUserIdType",
+                                            "description": "Identifier type for ActorUserId; set to OktaId when the identifier is present.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "ActorUsername",
+                                            "description": "Actor alternate identifier when it contains an at sign; otherwise empty.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "ActorUsernameType",
+                                            "description": "Username type assigned by the connector; set to UPN when ActorUsername is present.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "ActorUserType",
+                                            "description": "Actor category normalized from the Okta actor type, such as Regular, Application, or System Principal.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "AuthenticationContextAuthenticationProvider",
+                                            "description": "Provider used to authenticate the actor for the event.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "AuthenticationContextAuthenticationStep",
+                                            "description": "Authentication step number reported by Okta.",
                                             "type": "int",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "AuthenticationContextCredentialProvider",
+                                            "description": "Provider of the credentials used for authentication.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "AuthenticationContextInterface",
+                                            "description": "Interface through which the authentication occurred.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "AuthenticationContextIssuerId",
+                                            "description": "Identifier of the issuer in the authentication context.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "AuthenticationContextIssuerType",
+                                            "description": "Type of issuer in the authentication context.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "DebugData",
+                                            "description": "Diagnostic data supplied in the event debug context.",
                                             "type": "dynamic",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "DomainName",
+                                            "description": "Okta organization domain configured for this connector instance.",
                                             "type": "string"
                                         },
                                         {
                                             "name": "DvcAction",
+                                            "description": "Action normalized from the Okta outcome, such as Allow, Deny, or Drop; empty for unmapped outcomes.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "EventMessage",
+                                            "description": "Human-readable message describing the Okta event.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "EventOriginalResultDetails",
+                                            "description": "Original reason supplied by Okta for the event outcome.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "EventOriginalType",
+                                            "description": "Original Okta event type identifying the operation that occurred.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "EventOriginalUid",
+                                            "description": "Unique event identifier supplied by Okta.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "EventResult",
+                                            "description": "Outcome normalized from the Okta result to Success, Failure, Partial, or NA.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "EventSeverity",
+                                            "description": "Severity normalized from the Okta severity to Informational, Medium, or High.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "HttpUserAgent",
+                                            "description": "Raw user-agent string reported by the client.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "LegacyEventType",
+                                            "description": "Legacy event type supplied by Okta for compatibility.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "LogonMethod",
+                                            "description": "Credential type reported in the Okta authentication context.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "OriginalActorAlternateId",
+                                            "description": "Unmodified alternate identifier of the actor, such as an email address or login name.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "OriginalClientDevice",
+                                            "description": "Unmodified client device category reported by Okta.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "OriginalOutcomeResult",
+                                            "description": "Unmodified outcome result reported by Okta.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "OriginalSeverity",
+                                            "description": "Unmodified event severity reported by Okta.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "OriginalTarget",
+                                            "description": "Objects targeted by the action, including their identifiers, types, and available details.",
                                             "type": "dynamic",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "OriginalUserId",
+                                            "description": "Unmodified actor identifier reported by Okta, including the unknown value when supplied.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "OriginalUserType",
+                                            "description": "Unmodified actor type reported by Okta.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "Request",
+                                            "description": "Request context associated with the event, including the IP chain when supplied.",
                                             "type": "dynamic",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SecurityContextAsNumber",
+                                            "description": "Autonomous system number associated with the client IP address.",
                                             "type": "int",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SecurityContextAsOrg",
+                                            "description": "Organization associated with the autonomous system of the client IP address.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SecurityContextDomain",
+                                            "description": "Domain associated with the client IP address in the Okta security context.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SecurityContextIsProxy",
+                                            "description": "Indicates whether Okta identified the client IP address as a proxy.",
                                             "type": "boolean",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcDeviceType",
+                                            "description": "Normalized source device category; set to Computer when Okta reports a Computer client.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcDvcId",
+                                            "description": "Client device identifier reported by Okta.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcDvcOs",
+                                            "description": "Operating system reported in the client user agent.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcGeoCity",
+                                            "description": "City associated with the client geographic location.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcGeoCountry",
+                                            "description": "Country associated with the client geographic location.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcGeoLatitude",
+                                            "description": "Latitude of the client geographic location, in degrees.",
                                             "type": "real",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcGeoLongtitude",
+                                            "description": "Longitude of the client geographic location, in degrees.",
                                             "type": "real",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcGeoPostalCode",
+                                            "description": "Postal code associated with the client geographic location.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcGeoRegion",
+                                            "description": "State or region associated with the client geographic location.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcIpAddr",
+                                            "description": "IP address of the client that generated the event.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcIsp",
+                                            "description": "Internet service provider associated with the client IP address.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcZone",
+                                            "description": "Network zone reported by Okta for the client.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "TimeGenerated",
+                                            "description": "UTC timestamp when the Okta event was published.",
                                             "type": "datetime",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "TransactionDetail",
+                                            "description": "Additional details about the transaction associated with the event.",
                                             "type": "dynamic",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "TransactionId",
+                                            "description": "Identifier used to correlate events belonging to the same operation or request.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "TransactionType",
+                                            "description": "Type of transaction associated with the event.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "Version",
+                                            "description": "Version of the Okta System Log event structure.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
                                         },
                                         {
                                             "name": "SrcDvcIdType",
+                                            "description": "Identifier type for SrcDvcId; set to OktaId when the client identifier is present.",
                                             "type": "String",
                                             "isDefaultDisplay": false,
                                             "isHidden": false
@@ -2139,13 +2197,13 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
-                "contentProductId": "azuresentinel.azure-sentinel-solution-okta-dc-iqynj6soahetw",
+                "contentProductId": "azuresentinel.azure-sentinel-solution-okta-dc-ir6qce7sc5r6a",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
-                "version": "3.2.2",
-                "id": "azuresentinel.azure-sentinel-solution-okta-dc-iqynj6soahetw",
+                "version": "3.2.3",
+                "id": "azuresentinel.azure-sentinel-solution-okta-dc-ir6qce7sc5r6a",
                 "isDeprecated": false,
                 "description": ""
             },
@@ -2219,7 +2277,7 @@
                     },
                     "instructionSteps": [
                         {
-                            "description": "To enable the Okta Single Sign-On for Microsoft Sentinel, provide the required information below and click on Connect.\n>",
+                            "description": "To enable the Okta Single Sign-On for Microsoft Sentinel, provide the required information below and click on Connect.\n> Rate-limit handling checks every response with an 85% remaining-quota threshold, using the X-Rate-Limit-Limit, X-Rate-Limit-Remaining, and X-Rate-Limit-Reset response headers. The reset value is interpreted as Unix seconds for retry timing; Retry-After is not required when the reset header is present.",
                             "instructions": [
                                 {
                                     "type": "DataConnectorsGrid",
@@ -2284,7 +2342,7 @@
                 "parentId": "[extensionResourceId(resourceId('Microsoft.OperationalInsights/workspaces', parameters('workspace')), 'Microsoft.SecurityInsights/dataConnectorDefinitions', 'OktaSSOv2')]",
                 "contentId": "OktaSSOv2",
                 "kind": "DataConnector",
-                "version": "3.2.2",
+                "version": "3.2.3",
                 "source": {
                     "sourceId": "azuresentinel.azure-sentinel-solution-okta",
                     "name": "Okta Single Sign-On",
@@ -2303,7 +2361,7 @@
                 "dependencies": {
                     "criteria": [
                         {
-                            "version": "3.2.2",
+                            "version": "3.2.3",
                             "contentId": "OktaSSOv2Connections",
                             "kind": "ResourcesDataConnector"
                         }
@@ -2315,7 +2373,7 @@
         {
             "type": "Microsoft.OperationalInsights/workspaces/providers/contentTemplates",
             "apiVersion": "2023-04-01-preview",
-            "name": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/', concat(parameters('workspace'),'-dc-',uniquestring('OktaSSOv2Connections')), '3.2.2')]",
+            "name": "[concat(parameters('workspace'),'/Microsoft.SecurityInsights/', concat(parameters('workspace'),'-dc-',uniquestring('OktaSSOv2Connections')), '3.2.3')]",
             "location": "[parameters('workspace-location')]",
             "dependsOn": [
                 "[extensionResourceId(resourceId('Microsoft.OperationalInsights/workspaces', parameters('workspace')), 'Microsoft.SecurityInsights/contentPackages', 'azuresentinel.azure-sentinel-solution-okta')]"
@@ -2326,7 +2384,7 @@
                 "contentKind": "ResourcesDataConnector",
                 "mainTemplate": {
                     "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
-                    "contentVersion": "3.2.2",
+                    "contentVersion": "3.2.3",
                     "parameters": {
                         "guidValue": {
                             "defaultValue": "[[newGuid()]",
@@ -2375,7 +2433,7 @@
                                 "parentId": "[extensionResourceId(resourceId('Microsoft.OperationalInsights/workspaces', parameters('workspace')), 'Microsoft.SecurityInsights/dataConnectors', 'OktaSSOv2Connections')]",
                                 "contentId": "OktaSSOv2Connections",
                                 "kind": "ResourcesDataConnector",
-                                "version": "3.2.2",
+                                "version": "3.2.3",
                                 "source": {
                                     "sourceId": "azuresentinel.azure-sentinel-solution-okta",
                                     "name": "Okta Single Sign-On",
@@ -2442,10 +2500,28 @@
                                     },
                                     "rateLimitConfig": {
                                         "evaluation": {
-                                            "checkMode": "OnlyWhen429"
+                                            "checkMode": "AlwaysCheck",
+                                            "stopCondition": {
+                                                "type": "PercentageRemaining",
+                                                "value": 85
+                                            }
                                         },
                                         "extraction": {
-                                            "source": "DefaultHeaders"
+                                            "source": "CustomHeaders",
+                                            "headers": {
+                                                "limit": {
+                                                    "name": "X-Rate-Limit-Limit",
+                                                    "format": "Integer"
+                                                },
+                                                "remaining": {
+                                                    "name": "X-Rate-Limit-Remaining",
+                                                    "format": "Integer"
+                                                },
+                                                "reset": {
+                                                    "name": "X-Rate-Limit-Reset",
+                                                    "format": "UnixTimeSeconds"
+                                                }
+                                            }
                                         },
                                         "retryStrategy": {
                                             "useResetOrRetryAfterHeaders": true
@@ -2460,13 +2536,13 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
-                "contentProductId": "azuresentinel.azure-sentinel-solution-okta-rdc-3uq25sej7qbdk",
+                "contentProductId": "azuresentinel.azure-sentinel-solution-okta-rdc-upgts22pwsgws",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
-                "version": "3.2.2",
-                "id": "azuresentinel.azure-sentinel-solution-okta-rdc-3uq25sej7qbdk",
+                "version": "3.2.3",
+                "id": "azuresentinel.azure-sentinel-solution-okta-rdc-upgts22pwsgws",
                 "isDeprecated": false,
                 "description": ""
             },
@@ -2545,7 +2621,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -2632,7 +2708,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -2719,7 +2795,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -2806,7 +2882,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -2893,7 +2969,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -2980,7 +3056,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -3067,7 +3143,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -3154,7 +3230,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -3241,7 +3317,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -3328,7 +3404,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -4614,7 +4690,7 @@
                     ],
                     "metadata": {
                         "comments": "This OKTA connector uses okta API to perform different actions on the user accounts.",
-                        "lastUpdateTime": "2026-10-25T17:46:27.745Z",
+                        "lastUpdateTime": "2026-12-01T14:58:35.368Z",
                         "releaseNotes": {
                             "version": "1.0",
                             "title": "[replace('b', 'b', '')]",
@@ -4625,7 +4701,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -4986,7 +5062,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -5439,7 +5515,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -5948,7 +6024,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -6046,7 +6122,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -6129,7 +6205,7 @@
                     ]
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -6201,16 +6277,16 @@
             "apiVersion": "2023-04-01-preview",
             "location": "[parameters('workspace-location')]",
             "properties": {
-                "version": "3.2.2",
+                "version": "3.2.3",
                 "kind": "Solution",
                 "contentSchemaVersion": "3.0.0",
                 "displayName": "Okta Single Sign-On",
                 "publisherDisplayName": "Microsoft Sentinel, Microsoft Corporation",
                 "descriptionHtml": "<p><strong>Note:</strong> Please refer to the following before installing the solution:</p><p>\u2022 Review the solution <a target=\"_blank\" href=\"https://ms.portal.azure.com/verifyLink?href=https%3A%2F%2Fgithub.com%2FAzure%2FAzure-Sentinel%2Ftree%2Fmaster%2FSolutions%2FOkta%2520Single%2520Sign-On%2FReleaseNotes.md&amp;id=fx&amp;viewUsed=columnView\" rel=\"noopener\">Release Notes</a></p><p>\u2022 There may be <a target=\"_blank\" href=\"https://ms.portal.azure.com/verifyLink?href=https%3A%2F%2Faka.ms%2Fsentinelsolutionsknownissues&amp;id=fx&amp;viewUsed=columnView\" rel=\"noopener\">known issues</a> pertaining to this Solution, please refer to them before installing.</p><p>The <a target=\"_blank\" href=\"https://ms.portal.azure.com/verifyLink?href=https%3A%2F%2Fwww.okta.com%2Fproducts%2Fsingle-sign-on&amp;id=fx&amp;viewUsed=columnView\" rel=\"noopener\">Okta Single Sign-On (SSO)</a> solution for Microsoft Sentinel provides the capability to ingest <a target=\"_blank\" href=\"https://ms.portal.azure.com/verifyLink?href=https%3A%2F%2Fwww.okta.com%2Fintegrate%2Fdocumentation%2Fisv-syslog-references%2F&amp;id=fx&amp;viewUsed=columnView\" rel=\"noopener\">audit and event logs</a> into Microsoft Sentinel using the Okta API.</p><p><strong>Underlying Microsoft Technologies used:</strong></p><p>This solution takes a dependency on the following technologies, and some of these dependencies either may be in <a target=\"_blank\" href=\"https://azure.microsoft.com/support/legal/preview-supplemental-terms/\" rel=\"noopener\">Preview</a> state or might result in additional ingestion or operational costs:</p><p>a. <a target=\"_blank\" href=\"https://learn.microsoft.com/azure/azure-monitor/logs/data-collector-api?WT.mc_id=Portal-fx\" rel=\"noopener\">Azure Monitor HTTP Data Collector API</a></p><p>b. <a target=\"_blank\" href=\"https://azure.microsoft.com/services/functions/#overview\" rel=\"noopener\">Azure Functions</a></p><p>c. <a target=\"_blank\" href=\"https://learn.microsoft.com/azure/sentinel/create-codeless-connector?tabs=deploy-via-arm-template%2Cconnect-via-the-azure-portal&amp;WT.mc_id=Portal-fx\" rel=\"noopener\">Codeless Connector Platform (CCP)</a></p><p><strong>Data Connectors:</strong> 1, <strong>Parsers:</strong> 1, <strong>Workbooks:</strong> 1, <strong>Analytic Rules:</strong> 9, <strong>XDR Detections:</strong> 9, <strong>Hunting Queries:</strong> 10, <strong>Custom Azure Logic Apps Connectors:</strong> 1, <strong>Playbooks:</strong> 3, <strong>XDR Workbooks:</strong> 1</p><p><a target=\"_blank\" href=\"https://ms.portal.azure.com/verifyLink?href=https%3A%2F%2Faka.ms%2Fazuresentinel&amp;id=fx&amp;viewUsed=columnView\" rel=\"noopener\">Learn more about Microsoft Sentinel</a> | <a target=\"_blank\" href=\"https://ms.portal.azure.com/verifyLink?href=https%3A%2F%2Faka.ms%2Fazuresentinelsolutionsdoc&amp;id=fx&amp;viewUsed=columnView\" rel=\"noopener\">Learn more about Solutions</a></p>",
                 "contentKind": "Solution",
-                "contentProductId": "azuresentinel.azure-sentinel-solution-okta-sl-tbfqxh4zi6gbw",
-                "id": "azuresentinel.azure-sentinel-solution-okta-sl-tbfqxh4zi6gbw",
-                "icon": "https://catalogartifact.azureedge.net/publicartifacts/azuresentinel.azure-sentinel-solution-okta-aba5ea78-9601-4975-ade1-c34960c64bc9/image2_okt.png",
+                "contentProductId": "azuresentinel.azure-sentinel-solution-okta-sl-53durr6qtpome",
+                "id": "azuresentinel.azure-sentinel-solution-okta-sl-53durr6qtpome",
+                "icon": "https://catalogartifact.azureedge.net/publicartifacts/azuresentinel.azure-sentinel-solution-okta-7e6ada3d-0373-4761-8bfd-3ac0262405b1/image2_okt.png",
                 "contentId": "azuresentinel.azure-sentinel-solution-okta",
                 "parentId": "azuresentinel.azure-sentinel-solution-okta",
                 "source": {
@@ -6279,7 +6355,7 @@
                         {
                             "kind": "DataConnector",
                             "contentId": "OktaSSOv2Connections",
-                            "version": "3.2.2"
+                            "version": "3.2.3"
                         },
                         {
                             "kind": "HuntingQuery",
@@ -6604,7 +6680,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -6803,7 +6879,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -7000,7 +7076,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -7213,7 +7289,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -7426,7 +7502,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -7625,7 +7701,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -7846,7 +7922,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -8061,7 +8137,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
@@ -8264,7 +8340,7 @@
                     }
                 },
                 "packageKind": "Solution",
-                "packageVersion": "3.2.2",
+                "packageVersion": "3.2.3",
                 "packageName": "Okta Single Sign-On",
                 "packageId": "azuresentinel.azure-sentinel-solution-okta",
                 "contentSchemaVersion": "3.0.0",
